@@ -1,0 +1,16 @@
+{
+  "name": "pulumi-demo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "install-deps": "npm install",
+    "pulumi:up": "pulumi up",
+    "pulumi:destroy": "pulumi destroy"
+  },
+  "dependencies": {
+    "@pulumi/pulumi": "^3.60.0",
+    "@pulumi/aws": "^5.0.0",
+    "@pulumi/tls": "^4.0.0",
+    "@pulumi/github": "^5.0.0"
+  }
+}
